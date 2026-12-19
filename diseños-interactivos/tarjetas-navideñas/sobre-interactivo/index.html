@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta interactiva: sobre</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="escena">
+        <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir sobre" aria-expanded="false">
+            <!-- Solapa superior -->
+            <div class="solapa"></div>
+
+            <!-- Tarjeta interior -->
+            <article class="tarjeta">
+                <span class="destello">✦ ✧ ✦</span>
+                <h1 class="titulo">Felices Fiestas</h1>
+                <p class="subtitulo">y un próspero 2027</p>
+                <p class="mensaje">
+                    Que estas fiestas sean motivo de encuentro, alegría y paz.
+                    Gracias por acompañarnos y confiar en nosotros durante todo este año.
+                </p>
+                <footer class="firma">
+                    <strong>Nombre y Apellido</strong>
+                    <span>Profesión o saludo</span>
+                </footer>
+            </article>
+
+            <!-- Bolsillo frontal del sobre -->
+            <div class="bolsillo"></div>
+            <div class="sello" id="sello">★</div>
+        </div>
+        <p class="pista" id="pista">Hacé clic en el sobre para abrirlo</p>
+    </main>
+</body>
+</html>
